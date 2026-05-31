@@ -26,8 +26,6 @@ maintains stable quality across all resolutions.
 ├── models.py       # MultiResGrid, CoordinateNet, BlockDecoder
 ├── train.py        # training loops for both methods
 ├── eval.py         # evaluation: PSNR, SSIM, compression ratio, timing
-├── sweep.py        # full resolution sweep (256 / 512 / 1024)
-├── figures.py      # matplotlib figure generation for the report
 ├── data/           # textures — download separately (see below)
 └── outputs/        # generated checkpoints and reconstructions
 ```
