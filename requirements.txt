@@ -1,0 +1,17 @@
+# requirements.txt — Neural Texture Compression
+#
+# GPU NOTE: this project was developed on a GTX 1080 (sm_61, Pascal).
+# PyTorch 2.0.1 is the last version with sm_61 support via CUDA 11.8:
+#
+#   pip install torch==2.0.1+cu118 torchvision==0.15.2+cu118 \
+#       --index-url https://download.pytorch.org/whl/cu118
+#
+# On newer GPUs (Ampere / Ada, sm_80+) you can use a current PyTorch release:
+#
+#   pip install torch torchvision
+#
+# All other dependencies are version-agnostic:
+
+numpy<2           # numpy 2.x breaks torch 2.0.1 binary compatibility
+Pillow
+scikit-image      # for SSIM in eval.py

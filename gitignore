@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# PyTorch checkpoints — too large for git (use Git LFS or just exclude)
+outputs/**/*.pt
+
+# Generated images — reproducible by running eval.py
+outputs/**/*.png
+outputs/**/*.pdf
+
+# Keep the outputs folder structure but not its contents
+!outputs/.gitkeep
+
+# Data — download from PolyHaven (see README)
+data/
+
+# Conda / venv
+.env/
+env/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
